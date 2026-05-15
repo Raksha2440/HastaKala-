@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary">#7B4B2A</color>
+    <color name="primary_dark">#5A341B</color>
+    <color name="secondary">#C97E4F</color>
+    <color name="accent">#2C8A7B</color>
+    <color name="soft_primary">#F6E8DE</color>
+    <color name="soft_warning">#FFF3D8</color>
+    <color name="surface">#FFF8F2</color>
+    <color name="nav_selected">#7B4B2A</color>
+    <color name="nav_unselected">#9B8C81</color>
+</resources>

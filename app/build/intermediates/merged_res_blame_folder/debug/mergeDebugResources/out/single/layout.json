@@ -1,0 +1,42 @@
+[
+    {
+        "merged": "com.genspark.hastakalashop.app-mergeDebugResources-45:/layout/dialog_add_edit_product.xml",
+        "source": "com.genspark.hastakalashop.app-main-48:/layout/dialog_add_edit_product.xml"
+    },
+    {
+        "merged": "com.genspark.hastakalashop.app-mergeDebugResources-45:/layout/bottom_sheet_add_sale.xml",
+        "source": "com.genspark.hastakalashop.app-main-48:/layout/bottom_sheet_add_sale.xml"
+    },
+    {
+        "merged": "com.genspark.hastakalashop.app-mergeDebugResources-45:/layout/fragment_home.xml",
+        "source": "com.genspark.hastakalashop.app-main-48:/layout/fragment_home.xml"
+    },
+    {
+        "merged": "com.genspark.hastakalashop.app-mergeDebugResources-45:/layout/fragment_catalog.xml",
+        "source": "com.genspark.hastakalashop.app-main-48:/layout/fragment_catalog.xml"
+    },
+    {
+        "merged": "com.genspark.hastakalashop.app-mergeDebugResources-45:/layout/item_low_stock.xml",
+        "source": "com.genspark.hastakalashop.app-main-48:/layout/item_low_stock.xml"
+    },
+    {
+        "merged": "com.genspark.hastakalashop.app-mergeDebugResources-45:/layout/fragment_dashboard.xml",
+        "source": "com.genspark.hastakalashop.app-main-48:/layout/fragment_dashboard.xml"
+    },
+    {
+        "merged": "com.genspark.hastakalashop.app-mergeDebugResources-45:/layout/item_product.xml",
+        "source": "com.genspark.hastakalashop.app-main-48:/layout/item_product.xml"
+    },
+    {
+        "merged": "com.genspark.hastakalashop.app-mergeDebugResources-45:/layout/fragment_income.xml",
+        "source": "com.genspark.hastakalashop.app-main-48:/layout/fragment_income.xml"
+    },
+    {
+        "merged": "com.genspark.hastakalashop.app-mergeDebugResources-45:/layout/activity_main.xml",
+        "source": "com.genspark.hastakalashop.app-main-48:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.genspark.hastakalashop.app-mergeDebugResources-45:/layout/item_income.xml",
+        "source": "com.genspark.hastakalashop.app-main-48:/layout/item_income.xml"
+    }
+]

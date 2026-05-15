@@ -1,0 +1,49 @@
+com.genspark.hastakalashop.app-transition-1.5.0-0 C:\Users\braks\.gradle\caches\transforms-4\03217c376dc9a78bd220b8bea311b1e0\transformed\transition-1.5.0\res
+com.genspark.hastakalashop.app-appcompat-resources-1.7.0-1 C:\Users\braks\.gradle\caches\transforms-4\08045871352803910f4b2f448f859dd2\transformed\appcompat-resources-1.7.0\res
+com.genspark.hastakalashop.app-customview-poolingcontainer-1.0.0-2 C:\Users\braks\.gradle\caches\transforms-4\0ffd2e3afb609bafb94d9dba298526a9\transformed\customview-poolingcontainer-1.0.0\res
+com.genspark.hastakalashop.app-drawerlayout-1.1.1-3 C:\Users\braks\.gradle\caches\transforms-4\10a46510eda12956c2ef60a664bc64a3\transformed\drawerlayout-1.1.1\res
+com.genspark.hastakalashop.app-sqlite-framework-2.4.0-4 C:\Users\braks\.gradle\caches\transforms-4\147ee2189fc1a4b2ea7a98dd38347367\transformed\sqlite-framework-2.4.0\res
+com.genspark.hastakalashop.app-recyclerview-1.3.2-5 C:\Users\braks\.gradle\caches\transforms-4\19d09b9bec7b8adabc7ab541d1d3b0cd\transformed\recyclerview-1.3.2\res
+com.genspark.hastakalashop.app-coordinatorlayout-1.2.0-6 C:\Users\braks\.gradle\caches\transforms-4\1f4505d184a09d6ccd83bff4e3c9a460\transformed\coordinatorlayout-1.2.0\res
+com.genspark.hastakalashop.app-fragment-ktx-1.8.2-7 C:\Users\braks\.gradle\caches\transforms-4\2d1b26150484abd3d076be927f333a88\transformed\fragment-ktx-1.8.2\res
+com.genspark.hastakalashop.app-work-runtime-2.9.1-8 C:\Users\braks\.gradle\caches\transforms-4\319f7b37cced174fc30380633b0b6d0e\transformed\work-runtime-2.9.1\res
+com.genspark.hastakalashop.app-activity-1.9.1-9 C:\Users\braks\.gradle\caches\transforms-4\31bf5458cd84a65e2e0c893ed2699ae6\transformed\activity-1.9.1\res
+com.genspark.hastakalashop.app-savedstate-ktx-1.2.1-10 C:\Users\braks\.gradle\caches\transforms-4\3215c316729eca4f289083f3d34227cb\transformed\savedstate-ktx-1.2.1\res
+com.genspark.hastakalashop.app-core-ktx-1.13.1-11 C:\Users\braks\.gradle\caches\transforms-4\327af3f62e5cf612c8e9eac0a8fc7b2f\transformed\core-ktx-1.13.1\res
+com.genspark.hastakalashop.app-lifecycle-runtime-ktx-release-12 C:\Users\braks\.gradle\caches\transforms-4\4312a238732fcbedad90b142d16f3298\transformed\lifecycle-runtime-ktx-release\res
+com.genspark.hastakalashop.app-sqlite-2.4.0-13 C:\Users\braks\.gradle\caches\transforms-4\4317fbd93baef74d3fa338d224fac1d2\transformed\sqlite-2.4.0\res
+com.genspark.hastakalashop.app-fragment-1.8.2-14 C:\Users\braks\.gradle\caches\transforms-4\466df4f5188c477bb67106af38e7c12d\transformed\fragment-1.8.2\res
+com.genspark.hastakalashop.app-viewpager2-1.1.0-beta02-15 C:\Users\braks\.gradle\caches\transforms-4\4f8222486f8df9230e0003bbe0cacc44\transformed\viewpager2-1.1.0-beta02\res
+com.genspark.hastakalashop.app-cardview-1.0.0-16 C:\Users\braks\.gradle\caches\transforms-4\523f0cc679a04e7dcc83e3cc367f635e\transformed\cardview-1.0.0\res
+com.genspark.hastakalashop.app-emoji2-views-helper-1.3.0-17 C:\Users\braks\.gradle\caches\transforms-4\5367cd061398ab4f518dcdab0c0121c7\transformed\emoji2-views-helper-1.3.0\res
+com.genspark.hastakalashop.app-constraintlayout-2.0.1-18 C:\Users\braks\.gradle\caches\transforms-4\6a1c042ed089aa61001c92951e802083\transformed\constraintlayout-2.0.1\res
+com.genspark.hastakalashop.app-lifecycle-livedata-core-2.8.3-19 C:\Users\braks\.gradle\caches\transforms-4\6b46c2e0de201a616fbfa4c4e1c15592\transformed\lifecycle-livedata-core-2.8.3\res
+com.genspark.hastakalashop.app-core-runtime-2.2.0-20 C:\Users\braks\.gradle\caches\transforms-4\6d4d418b0c5393c94f91da078a6b0c72\transformed\core-runtime-2.2.0\res
+com.genspark.hastakalashop.app-appcompat-1.7.0-21 C:\Users\braks\.gradle\caches\transforms-4\704a3c4169f36e5aff8a143b95b6710c\transformed\appcompat-1.7.0\res
+com.genspark.hastakalashop.app-work-runtime-ktx-2.9.1-22 C:\Users\braks\.gradle\caches\transforms-4\717ea1a0bdeb987c10b5522e95c5a457\transformed\work-runtime-ktx-2.9.1\res
+com.genspark.hastakalashop.app-emoji2-1.3.0-23 C:\Users\braks\.gradle\caches\transforms-4\868a55f7d79383792b26d5b53f15b066\transformed\emoji2-1.3.0\res
+com.genspark.hastakalashop.app-startup-runtime-1.1.1-24 C:\Users\braks\.gradle\caches\transforms-4\8a8409af0176208290f4d134305546b9\transformed\startup-runtime-1.1.1\res
+com.genspark.hastakalashop.app-lifecycle-viewmodel-release-25 C:\Users\braks\.gradle\caches\transforms-4\8cfd4ee834d2686574ee1c2f394bb987\transformed\lifecycle-viewmodel-release\res
+com.genspark.hastakalashop.app-lifecycle-livedata-core-ktx-2.8.3-26 C:\Users\braks\.gradle\caches\transforms-4\9209b2edfaa94e141ec9a0f0835ed92a\transformed\lifecycle-livedata-core-ktx-2.8.3\res
+com.genspark.hastakalashop.app-room-ktx-2.6.1-27 C:\Users\braks\.gradle\caches\transforms-4\9828d2137ee5327b0dbdc62cb3601a04\transformed\room-ktx-2.6.1\res
+com.genspark.hastakalashop.app-annotation-experimental-1.4.0-28 C:\Users\braks\.gradle\caches\transforms-4\983c682bf9168d8bc9c6d509d68818b4\transformed\annotation-experimental-1.4.0\res
+com.genspark.hastakalashop.app-material-1.12.0-29 C:\Users\braks\.gradle\caches\transforms-4\bcd76576039abe4fc242de684dcac461\transformed\material-1.12.0\res
+com.genspark.hastakalashop.app-activity-ktx-1.9.1-30 C:\Users\braks\.gradle\caches\transforms-4\c5f8a0357fd53ca156018c02722183ef\transformed\activity-ktx-1.9.1\res
+com.genspark.hastakalashop.app-room-runtime-2.6.1-31 C:\Users\braks\.gradle\caches\transforms-4\cb3ae7f1bb6914b7b926bcf56e39bcdc\transformed\room-runtime-2.6.1\res
+com.genspark.hastakalashop.app-lifecycle-livedata-2.8.3-32 C:\Users\braks\.gradle\caches\transforms-4\eaa07f393496cc0fd67d1b01eda173c9\transformed\lifecycle-livedata-2.8.3\res
+com.genspark.hastakalashop.app-savedstate-1.2.1-33 C:\Users\braks\.gradle\caches\transforms-4\eac37a4327d955cd5f366548813a0a2b\transformed\savedstate-1.2.1\res
+com.genspark.hastakalashop.app-lifecycle-process-2.8.3-34 C:\Users\braks\.gradle\caches\transforms-4\eaf2c57697c3a4b7c87016317c748edb\transformed\lifecycle-process-2.8.3\res
+com.genspark.hastakalashop.app-lifecycle-viewmodel-savedstate-2.8.3-35 C:\Users\braks\.gradle\caches\transforms-4\eca6fde129ae6e7ae03ca54205da4f36\transformed\lifecycle-viewmodel-savedstate-2.8.3\res
+com.genspark.hastakalashop.app-lifecycle-livedata-ktx-2.8.3-36 C:\Users\braks\.gradle\caches\transforms-4\ede1197a30722660cede4dc2349bab7e\transformed\lifecycle-livedata-ktx-2.8.3\res
+com.genspark.hastakalashop.app-core-1.13.1-37 C:\Users\braks\.gradle\caches\transforms-4\eecbda8adc5521377f06f41deda43748\transformed\core-1.13.1\res
+com.genspark.hastakalashop.app-lifecycle-runtime-release-38 C:\Users\braks\.gradle\caches\transforms-4\f4bbe684cdf952248d2500043a5f26db\transformed\lifecycle-runtime-release\res
+com.genspark.hastakalashop.app-lifecycle-viewmodel-ktx-2.8.3-39 C:\Users\braks\.gradle\caches\transforms-4\f80d2bf1f957cf67c4f132db1c337cef\transformed\lifecycle-viewmodel-ktx-2.8.3\res
+com.genspark.hastakalashop.app-profileinstaller-1.3.1-40 C:\Users\braks\.gradle\caches\transforms-4\fd50654ca51de888bd7dc200a40f860e\transformed\profileinstaller-1.3.1\res
+com.genspark.hastakalashop.app-lifecycle-service-2.8.3-41 C:\Users\braks\.gradle\caches\transforms-4\fe35406209f769aff80e280fa137d4b6\transformed\lifecycle-service-2.8.3\res
+com.genspark.hastakalashop.app-pngs-42 C:\hasta\HastaKalaShop_Android_Project (1)\HastaKalaShop_Android_Project\HastaKalaShop\app\build\generated\res\pngs\debug
+com.genspark.hastakalashop.app-resValues-43 C:\hasta\HastaKalaShop_Android_Project (1)\HastaKalaShop_Android_Project\HastaKalaShop\app\build\generated\res\resValues\debug
+com.genspark.hastakalashop.app-packageDebugResources-44 C:\hasta\HastaKalaShop_Android_Project (1)\HastaKalaShop_Android_Project\HastaKalaShop\app\build\intermediates\incremental\debug\packageDebugResources\merged.dir
+com.genspark.hastakalashop.app-packageDebugResources-45 C:\hasta\HastaKalaShop_Android_Project (1)\HastaKalaShop_Android_Project\HastaKalaShop\app\build\intermediates\incremental\debug\packageDebugResources\stripped.dir
+com.genspark.hastakalashop.app-debug-46 C:\hasta\HastaKalaShop_Android_Project (1)\HastaKalaShop_Android_Project\HastaKalaShop\app\build\intermediates\merged_res\debug\mergeDebugResources
+com.genspark.hastakalashop.app-debug-47 C:\hasta\HastaKalaShop_Android_Project (1)\HastaKalaShop_Android_Project\HastaKalaShop\app\src\debug\res
+com.genspark.hastakalashop.app-main-48 C:\hasta\HastaKalaShop_Android_Project (1)\HastaKalaShop_Android_Project\HastaKalaShop\app\src\main\res

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:ns1="http://schemas.android.com/tools">
+    <color name="accent">#2C8A7B</color>
+    <color name="nav_selected">#7B4B2A</color>
+    <color name="nav_unselected">#9B8C81</color>
+    <color name="primary">#7B4B2A</color>
+    <color name="primary_dark">#5A341B</color>
+    <color name="secondary">#C97E4F</color>
+    <color name="soft_primary">#F6E8DE</color>
+    <color name="soft_warning">#FFF3D8</color>
+    <color name="surface">#FFF8F2</color>
+    <string name="add_product">Add Product</string>
+    <string name="app_name">Hasta Kala Shop</string>
+    <string name="cancel">Cancel</string>
+    <string name="edit_product">Edit Product</string>
+    <string name="reminder_channel_name">Sales Reminder</string>
+    <string name="reminder_text">Open Hasta Kala Shop and record any sales you made today.</string>
+    <string name="reminder_title">Log today\'s sales</string>
+    <string name="save">Save</string>
+    <string name="share_csv">Share CSV</string>
+    <style name="Theme.HastaKalaShop" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorOnPrimary">@android:color/white</item>
+        <item name="colorPrimaryContainer">@color/soft_primary</item>
+        <item name="colorSecondary">@color/secondary</item>
+        <item name="colorSurface">@color/surface</item>
+        <item name="android:statusBarColor">@color/primary_dark</item>
+        <item name="android:navigationBarColor">@android:color/white</item>
+        <item name="android:windowLightStatusBar" ns1:targetApi="m">false</item>
+    </style>
+</resources>
